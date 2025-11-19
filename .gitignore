@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model files (IMPORTANT)
+*.pkl
+*.h5
+*.pt
+*.model
+
+# Logs
+*.log
+
+# OS junk files
+.DS_Store
+
+# Anything else
+*.sqlite3
